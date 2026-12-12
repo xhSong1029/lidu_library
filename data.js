@@ -1,0 +1,1 @@
+window.poetryData = { poems: [{}, {}], pairs: [] };
