@@ -45,7 +45,7 @@ function home() {
     <section class="hero">
       <div class="hero-copy">
         <p class="eyebrow">唐诗对读</p>
-        <h1>李杜之间</h1>
+        <h1>lidu_library</h1>
         <p class="hero-subtitle">一句相似，两首诗。</p>
         <p class="hero-description">从李白或杜甫的一句诗出发，找到另一位诗人笔下相似的句子，再把两首诗放在一起读。</p>
         <a class="button primary" href="#explore">开始寻句 <span aria-hidden="true">→</span></a>
@@ -193,7 +193,7 @@ function route(focus) {
   else if (page === "about") about();
   else home();
   const title = main.querySelector("h1").textContent;
-  document.title = title === "李杜之间" ? "李杜之间 · 唐诗对读" : `${title} · 李杜之间`;
+  document.title = title === "lidu_library" ? "lidu_library · 唐诗对读" : `${title} · lidu_library`;
   if (focus) {
     main.focus({ preventScroll: true });
     window.scrollTo(0, 0);
